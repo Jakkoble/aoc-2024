@@ -1,0 +1,8 @@
+# Exclude all .sln files in any subdirectory
+**/*.sln
+
+# Exclude all bin directories in any subdirectory
+**/bin/
+
+# Exclude all obj directories in any subdirectory
+**/obj/
